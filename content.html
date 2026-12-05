@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Password and MFA | Password Security and MFA</title>
+  <meta name="description" content="Detailed explanation of strong passwords, how hackers steal them, and how MFA works.">
+  <link rel="icon" href="shield.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ===== Header and navigation (same on every page) ===== -->
+<header class="site-header">
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html" class="brand"><img src="shield.svg" alt="">Password Security</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="content.html" aria-current="page">Password &amp; MFA</a></li>
+      <li><a href="resources.html">Tips &amp; Resources</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <header class="page-title">
+    <h1>Password Security and MFA</h1>
+    <p>Everything you need to know about protecting your accounts, in plain language.</p>
+  </header>
+
+  <!-- ===== PASSWORD SECURITY ===== -->
+  <section class="block" id="passwords">
+    <h2 class="title">Password Security</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>What makes a password strong?</h3>
+        <ul>
+          <li><strong>Long:</strong> at least 12 characters. Length matters most.</li>
+          <li><strong>Unpredictable:</strong> not based on your name, birthday or pet.</li>
+          <li><strong>Unique:</strong> never used on another account.</li>
+          <li><strong>Varied:</strong> a mix of letters, numbers and symbols helps, and so does a passphrase of several random words.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Characteristics of weak passwords</h3>
+        <ul>
+          <li>Short (under 8 characters).</li>
+          <li>Common words or patterns, like “password” or “123456”.</li>
+          <li>Personal details such as names or birthdays.</li>
+          <li>Keyboard patterns like “qwerty”.</li>
+          <li>Reused on several websites.</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="sub-title">Examples (all fictional)</h3>
+    <div class="grid two">
+      <div class="card weak"><h3>Weak</h3><code>maria2005</code><code>qwerty123</code><code>iloveyou</code><p>Easy to guess from a name, a date or a common pattern.</p></div>
+      <div class="card strong"><h3>Strong</h3><code>Blue-Tricycle-Eats-9-Mangoes!</code><code>v7#Rk2$wLq9@Zt</code><p>Long, random and mixed. Do not reuse these examples.</p></div>
+    </div>
+  </section>
+
+  <section class="block band">
+    <div class="inner">
+      <h2 class="title">Mistakes and Attacks</h2>
+      <div class="grid two">
+        <article class="card">
+          <h3>Common password mistakes</h3>
+          <ul>
+            <li>Using the same password everywhere.</li>
+            <li>Writing passwords on sticky notes or sharing them in chat.</li>
+            <li>Using personal information.</li>
+            <li>Saving passwords in a public or shared computer’s browser.</li>
+            <li>Ignoring breach alerts.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>How hackers steal passwords</h3>
+          <ul>
+            <li><strong>Phishing:</strong> fake emails or sites that trick you into typing your password.</li>
+            <li><strong>Data breaches:</strong> leaked databases that are reused against other sites (credential stuffing).</li>
+            <li><strong>Brute force and guessing:</strong> programs that try common passwords very quickly.</li>
+            <li><strong>Malware and keyloggers:</strong> software that records what you type.</li>
+            <li><strong>Shoulder surfing and public Wi-Fi snooping.</strong></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Creating and protecting strong passwords</h3>
+          <ul>
+            <li>Build a passphrase from 4 or more random words.</li>
+            <li>Make every account’s password different.</li>
+            <li>Never share passwords, even with friends.</li>
+            <li>Lock your phone and computer with a PIN or biometrics.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>What is a password manager?</h3>
+          <p>A password manager is an app that creates long random passwords, stores them in an encrypted vault, and fills them in for you. You only remember one strong master password. Choose a well-known, trusted manager and protect it with MFA.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PASSWORD CHECKER ===== -->
+  <section class="block" id="checker">
+    <h2 class="title">Try the Password Strength Checker</h2>
+    <p class="lead">Type a fictional password to see its strength. Do not enter a real password. The check runs only in your browser.</p>
+    <div class="card checker">
+      <label for="pw">Sample password</label>
+      <div class="pw-row">
+        <input type="password" id="pw" placeholder="Type a made-up password" autocomplete="off" spellcheck="false">
+        <button class="btn" id="toggle" type="button" aria-pressed="false">Show</button>
+      </div>
+      <div class="meter" aria-hidden="true"><div id="bar"></div></div>
+      <p class="verdict" id="verdict" aria-live="polite">Type a sample password to begin.</p>
+      <ul class="rules" id="rules">
+        <li data-r="len">At least 12 characters</li>
+        <li data-r="low">A lowercase letter</li>
+        <li data-r="up">An uppercase letter</li>
+        <li data-r="num">A number</li>
+        <li data-r="sym">A symbol (! @ # $)</li>
+        <li data-r="common">No common word or simple pattern</li>
+      </ul>
+      <p id="suggest" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ===== MFA ===== -->
+  <section class="block band" id="mfa">
+    <div class="inner">
+      <h2 class="title">Multi-Factor Authentication (MFA)</h2>
+      <p class="lead"><strong>Definition:</strong> MFA is a login method that requires two or more different kinds of proof that you are really you.</p>
+      <div class="grid two">
+        <article class="card">
+          <h3>How MFA works</h3>
+          <ol>
+            <li>You enter your username and password.</li>
+            <li>The service asks for a second factor.</li>
+            <li>You approve it with your phone, key or fingerprint.</li>
+            <li>You are logged in. A stolen password alone fails at step 2.</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>Benefits of enabling MFA</h3>
+          <ul>
+            <li>Blocks most automated account takeovers.</li>
+            <li>Protects you even if a password leaks.</li>
+            <li>Alerts you when someone else tries to log in.</li>
+            <li>Free and quick to set up on most services.</li>
+          </ul>
+        </article>
+      </div>
+
+      <h3 class="sub-title">The three authentication factors</h3>
+      <div class="grid three">
+        <article class="card"><div class="icon" aria-hidden="true">🧠</div><h3>Something you know</h3><p>A password or PIN.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">📲</div><h3>Something you have</h3><p>Your phone or a physical security key.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">👆</div><h3>Something you are</h3><p>Your fingerprint or facial recognition.</p></article>
+      </div>
+
+      <h3 class="sub-title">MFA in everyday life</h3>
+      <div class="grid three">
+        <div class="card"><h3>ATM withdrawal</h3><p>Your card (have) plus your PIN (know).</p></div>
+        <div class="card"><h3>E-wallet and bank apps</h3><p>Your password plus an SMS or app code, or a fingerprint.</p></div>
+        <div class="card"><h3>Social media login</h3><p>Your password plus approval from a trusted device.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="btn-row">
+      <a class="btn" href="resources.html">Next: Tips &amp; Resources</a>
+      <a class="btn outline" href="index.html">Back to Home</a>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Footer (same on every page) ===== -->
+<footer>
+  <h2>Password Security and Multi-Factor Authentication (MFA)</h2>
+  <p>Group Members: Member 1 &bull; Member 2 &bull; Member 3 &bull; Member 4</p>
+  <p>Image credit: shield illustration (shield.svg) was created for this project and may be reused freely.</p>
+  <p>&copy; <span id="year">2026</span> Educational project. No passwords are collected or stored.</p>
+</footer>
+<button id="topBtn" aria-label="Back to top" hidden>&uarr;</button>
+<script src="script.js"></script>
+</body>
+</html>

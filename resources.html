@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tips and Resources | Password Security and MFA</title>
+  <meta name="description" content="Password tips, MFA setup steps, hacked-account guide, FAQ and credible references.">
+  <link rel="icon" href="shield.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ===== Header and navigation (same on every page) ===== -->
+<header class="site-header">
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html" class="brand"><img src="shield.svg" alt="">Password Security</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="content.html">Password &amp; MFA</a></li>
+      <li><a href="resources.html" aria-current="page">Tips &amp; Resources</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <header class="page-title">
+    <h1>Safety Tips and Resources</h1>
+    <p>Practical steps you can use today, plus trusted places to learn more.</p>
+  </header>
+
+  <!-- ===== 10 password tips ===== -->
+  <section class="block">
+    <h2 class="title">10 Practical Password Security Tips</h2>
+    <div class="grid three">
+      <article class="card"><h3>1. Go long</h3><p>Use 12 or more characters. A passphrase of random words is long and easy to remember.</p></article>
+      <article class="card"><h3>2. Make each one unique</h3><p>Never reuse a password across accounts.</p></article>
+      <article class="card"><h3>3. Skip personal info</h3><p>Avoid names, birthdays, school and phone numbers.</p></article>
+      <article class="card"><h3>4. Use a password manager</h3><p>Let a trusted app create and store strong passwords.</p></article>
+      <article class="card"><h3>5. Never share</h3><p>No legitimate service will ask for your password by message or call.</p></article>
+      <article class="card"><h3>6. Beware of phishing</h3><p>Check the sender and the web address before you log in.</p></article>
+      <article class="card"><h3>7. Check for breaches</h3><p>Use Have I Been Pwned to see if your email appeared in a leak.</p></article>
+      <article class="card"><h3>8. Change it when needed</h3><p>Change a password after a breach or if you suspect misuse, instead of changing on a fixed schedule.</p></article>
+      <article class="card"><h3>9. Secure your devices</h3><p>Lock your phone and laptop and keep software updated.</p></article>
+      <article class="card"><h3>10. Be careful on public devices</h3><p>Avoid logging in on shared computers, and always sign out.</p></article>
+    </div>
+  </section>
+
+  <!-- ===== 5 reasons MFA is important ===== -->
+  <section class="block band">
+    <div class="inner">
+      <h2 class="title">5 Reasons Why MFA Is Important</h2>
+      <div class="card"><ol>
+        <li><strong>Passwords get stolen.</strong> MFA stops attackers who only have the password.</li>
+        <li><strong>It defeats reused passwords.</strong> A leak on one site does not open your other accounts.</li>
+        <li><strong>It blocks automated attacks.</strong> Bots cannot supply your phone or fingerprint.</li>
+        <li><strong>It gives early warning.</strong> Unexpected approval prompts tell you someone has your password.</li>
+        <li><strong>It protects important accounts.</strong> Email, banking and school accounts hold the most valuable data.</li>
+      </ol></div>
+    </div>
+  </section>
+
+  <!-- ===== Enable MFA ===== -->
+  <section class="block">
+    <h2 class="title">Step-by-Step: Enabling MFA</h2>
+    <p class="lead">The menu names differ by app, but the steps are almost always the same.</p>
+    <div class="card"><ol class="steps">
+      <li><strong>Open your account settings.</strong> Look for Security, Privacy or Login.</li>
+      <li><strong>Find the MFA option.</strong> It may be called Two-Step Verification, 2FA or Multi-Factor Authentication.</li>
+      <li><strong>Choose a method.</strong> Prefer an authenticator app or security key. Use SMS only if nothing else is offered.</li>
+      <li><strong>Link your device.</strong> For an app, scan the QR code with an authenticator app.</li>
+      <li><strong>Enter the code to confirm.</strong> Type the 6-digit code shown to finish setup.</li>
+      <li><strong>Save your backup codes.</strong> Keep them offline in a safe place in case you lose your phone.</li>
+      <li><strong>Test it.</strong> Log out and log in again to be sure it works.</li>
+    </ol></div>
+    <p class="note">Start with your email account. If someone controls your email, they can reset your other passwords.</p>
+  </section>
+
+  <!-- ===== Hacked account ===== -->
+  <section class="block band">
+    <div class="inner">
+      <h2 class="title">What to Do If Your Account Gets Hacked</h2>
+      <div class="card"><ol class="steps">
+        <li><strong>Try to log in and change your password</strong> to a new, unique one right away.</li>
+        <li><strong>Use account recovery</strong> if you are locked out, and report the account as hacked to the service.</li>
+        <li><strong>Change the password anywhere you reused it.</strong> Start with email, then banking.</li>
+        <li><strong>Turn on MFA</strong> and sign out of all other devices.</li>
+        <li><strong>Check for changes.</strong> Review recovery email, phone number, forwarding rules and recent activity.</li>
+        <li><strong>Warn your contacts</strong> not to click strange messages sent from your account.</li>
+        <li><strong>Watch your bank and e-wallet</strong> and contact the provider if money is involved.</li>
+        <li><strong>Scan your device</strong> with trusted security software in case of malware.</li>
+      </ol></div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="block">
+    <h2 class="title">Frequently Asked Questions</h2>
+    <p class="lead">Click a question to see the answer.</p>
+    <details class="faq"><summary>Are long passphrases better than short complex passwords?</summary><p>Usually, yes. Length makes guessing much harder, and a phrase of random words is easier to remember than a short jumble of symbols.</p></details>
+    <details class="faq"><summary>Is it safe to use a password manager?</summary><p>For most people it is safer than reusing passwords or writing them down. Pick a reputable manager, use a strong master password, and turn on MFA for it.</p></details>
+    <details class="faq"><summary>Is SMS MFA good enough?</summary><p>It is much better than no MFA. However, text messages can be intercepted through SIM-swapping, so authenticator apps and security keys are stronger when available.</p></details>
+    <details class="faq"><summary>What if I lose my phone?</summary><p>Use the backup codes you saved when setting up MFA, or the service’s account recovery. This is why backup codes should be stored somewhere safe.</p></details>
+    <details class="faq"><summary>How often should I change my passwords?</summary><p>Current guidance, including from NIST, favors changing a password when there is a reason, such as a breach, rather than on a fixed schedule.</p></details>
+    <details class="faq"><summary>Does the password checker on this site save my password?</summary><p>No. It runs only in your browser and nothing is stored or sent. Still, only test fictional passwords.</p></details>
+  </section>
+
+  <!-- ===== References ===== -->
+  <section class="block band">
+    <div class="inner">
+      <h2 class="title">References and Useful Links</h2>
+      <div class="grid two">
+        <article class="card"><h3>CISA: Secure Our World</h3><p>Plain-language guides on strong passwords, MFA and phishing.</p><p><a href="https://www.cisa.gov/secure-our-world" target="_blank" rel="noopener">cisa.gov/secure-our-world</a></p></article>
+        <article class="card"><h3>NIST SP 800-63B</h3><p>US government digital identity guidelines, including password rules.</p><p><a href="https://pages.nist.gov/800-63-3/sp800-63b.html" target="_blank" rel="noopener">pages.nist.gov/800-63-3/sp800-63b.html</a></p></article>
+        <article class="card"><h3>NCSC: Three Random Words</h3><p>UK National Cyber Security Centre advice on passphrases.</p><p><a href="https://www.ncsc.gov.uk/collection/top-tips-for-staying-secure-online/three-random-words" target="_blank" rel="noopener">ncsc.gov.uk</a></p></article>
+        <article class="card"><h3>OWASP Authentication Cheat Sheet</h3><p>Technical best practices for secure login systems.</p><p><a href="https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html" target="_blank" rel="noopener">cheatsheetseries.owasp.org</a></p></article>
+        <article class="card"><h3>Have I Been Pwned</h3><p>Check whether your email appeared in a known data breach.</p><p><a href="https://haveibeenpwned.com" target="_blank" rel="noopener">haveibeenpwned.com</a></p></article>
+        <article class="card"><h3>FTC: Recover Your Hacked Account</h3><p>Steps to take after an account is compromised.</p><p><a href="https://consumer.ftc.gov/articles/how-recover-your-hacked-account" target="_blank" rel="noopener">consumer.ftc.gov</a></p></article>
+      </div>
+      <p class="note"><strong>Image attribution:</strong> The shield illustration (shield.svg) is an original graphic made for this project. Icons are standard emoji characters.</p>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="btn-row">
+      <a class="btn" href="content.html">Review Password &amp; MFA</a>
+      <a class="btn outline" href="index.html">Back to Home</a>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Footer (same on every page) ===== -->
+<footer>
+  <h2>Password Security and Multi-Factor Authentication (MFA)</h2>
+  <p>Group Members: Member 1 &bull; Member 2 &bull; Member 3 &bull; Member 4</p>
+  <p>Image credit: shield illustration (shield.svg) was created for this project and may be reused freely.</p>
+  <p>&copy; <span id="year">2026</span> Educational project. No passwords are collected or stored.</p>
+</footer>
+<button id="topBtn" aria-label="Back to top" hidden>&uarr;</button>
+<script src="script.js"></script>
+</body>
+</html>
