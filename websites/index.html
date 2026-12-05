@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Password Security and MFA</title>
+  <meta name="description" content="Learn about strong passwords and Multi-Factor Authentication.">
+  <link rel="icon" href="shield.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ===== Header and navigation (same on every page) ===== -->
+<header class="site-header">
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html" class="brand"><img src="shield.svg" alt="">Password Security</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul id="menu">
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="content.html">Password &amp; MFA</a></li>
+      <li><a href="resources.html">Tips &amp; Resources</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div>
+      <h1>Password Security and Multi-Factor Authentication (MFA)</h1>
+      <p>Your email, social media, school portal and bank all sit behind a password. Learn how to make yours hard to crack and how a second layer of proof keeps hackers out even when a password leaks.</p>
+      <div class="btn-row">
+        <a class="btn" href="content.html">Start Learning</a>
+        <a class="btn outline" href="content.html#checker">Try the Checker</a>
+        <a class="btn outline" href="resources.html">Tips &amp; Resources</a>
+      </div>
+    </div>
+    <img src="shield.svg" alt="Illustration of a shield with a padlock">
+  </section>
+
+  <!-- ===== Core ideas ===== -->
+  <section class="block band">
+    <div class="inner">
+      <h2 class="title">The Basics</h2>
+      <p class="lead">Three ideas to understand before you explore the rest of the site.</p>
+      <div class="grid three">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🔑</div>
+          <h3>What is Password Security?</h3>
+          <p>Password security is the practice of creating passwords that are hard to guess and keeping them private, so that only you can open your accounts.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛡️</div>
+          <h3>Why does it matter?</h3>
+          <p>Your accounts contain personal data, money and your identity. Attackers test billions of leaked passwords, and one weak or reused password can unlock many accounts.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📱</div>
+          <h3>What is MFA?</h3>
+          <p>Multi-Factor Authentication asks for two or more kinds of proof, such as a password plus a code from your phone, before it lets you in.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Objectives ===== -->
+  <section class="block">
+    <h2 class="title">Website Objectives</h2>
+    <p class="lead">After visiting this website, you should be able to:</p>
+    <div class="grid two">
+      <div class="card"><ul>
+        <li>Explain what makes a password strong or weak.</li>
+        <li>Recognize how hackers steal passwords.</li>
+        <li>Test a sample password with the strength checker.</li>
+      </ul></div>
+      <div class="card"><ul>
+        <li>Describe how MFA works and its three factors.</li>
+        <li>Turn on MFA for your own accounts.</li>
+        <li>Know what to do if an account gets hacked.</li>
+      </ul></div>
+    </div>
+    <div class="btn-row">
+      <a class="btn" href="content.html">Go to Password &amp; MFA</a>
+      <a class="btn outline" href="resources.html">Go to Tips &amp; Resources</a>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Footer (same on every page) ===== -->
+<footer>
+  <h2>Password Security and Multi-Factor Authentication (MFA)</h2>
+  <p>Group Members: Member 1 &bull; Member 2 &bull; Member 3 &bull; Member 4</p>
+  <p>Image credit: shield illustration (shield.svg) was created for this project and may be reused freely.</p>
+  <p>&copy; <span id="year">2026</span> Educational project. No passwords are collected or stored.</p>
+</footer>
+<button id="topBtn" aria-label="Back to top" hidden>&uarr;</button>
+<script src="script.js"></script>
+</body>
+</html>
